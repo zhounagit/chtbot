@@ -13,6 +13,17 @@ fluency and design thinking in each ecosystem.
 - **In-session commands** — `/model`, `/system`, `/clear`, `/save`, `/help`, `/exit`
 - **Configurable** — CLI flags for model, system prompt, provider, and oneshot mode
 
+## Install
+
+```bash
+# Build the Go binary
+cd go/cht && go build -o cht .
+
+# Optional: install to your PATH
+mv cht /usr/local/bin/cht       # macOS/Linux
+# or add the directory to your PATH and run ./cht
+```
+
 ## Usage
 
 ```bash
